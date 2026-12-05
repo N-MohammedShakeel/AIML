@@ -1,0 +1,70 @@
+{
+  "info": {
+    "name": "LangGraph Blog Generation & Translation API",
+    "_postman_id": "8f3b4c12-9e23-4a11-b204-cde983712891",
+    "description": "Postman API test suite for LangGraph FastAPI endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["health"]
+        }
+      }
+    },
+    {
+      "name": "Generate Blog Post",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"topic\": \"Model Context Protocol (MCP) in Enterprise AI\",\n  \"target_audience\": \"AI Systems Engineers\",\n  \"word_count_target\": 1500\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/v1/generate-blog",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "generate-blog"]
+        }
+      }
+    },
+    {
+      "name": "Translate Blog Post",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"source_text\": \"# Mastering LangGraph\\nLangGraph is a stateful orchestration framework for agentic workflows.\",\n  \"target_language\": \"Spanish\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/v1/translate-blog",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "translate-blog"]
+        }
+      }
+    }
+  ]
+}

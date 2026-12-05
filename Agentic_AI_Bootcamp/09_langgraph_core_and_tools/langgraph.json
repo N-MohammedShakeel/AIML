@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "agent": "./05_react_agent_from_scratch.py:scratch_react_agent"
+  },
+  "env": ".env"
+}

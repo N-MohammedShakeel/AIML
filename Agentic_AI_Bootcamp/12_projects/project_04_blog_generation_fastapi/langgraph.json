@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "blog_generator": "./blog_graph.py:blog_generation_app",
+    "translator": "./translation_graph.py:translation_app"
+  },
+  "env": ".env"
+}
